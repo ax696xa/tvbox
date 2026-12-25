@@ -18,3 +18,13 @@
 再来一个网站 https://tvbox.clbug.com/ 号称官网，进去后里面有源的页面，列出了源的地址列表还有iptv的直播源也是不错的选择。
 
 直播源的网页 https://iptv.clbug.com/
+
+其他资源
+
+视频源
+https://www.juwanhezi.com/jsonlist
+
+直播源
+https://www.juwanhezi.com/live
+
+
